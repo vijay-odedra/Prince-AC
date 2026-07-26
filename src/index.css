@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap');
+@import "tailwindcss";
+
+/* 1. Define the font family */
+@font-face {
+  font-family: 'Eternalo';
+  src: url('fonts/eternalo.woff2') format('woff2'),
+       url('fonts/eternalo.woff') format('woff');
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* =====================================
+   THEME COLOR PALETTE & GLOBAL RESET
+===================================== */
+
+:root {
+    --primary-blue: #0757D5;
+    --button-blue: #0755CC;
+    --main-heading: #171B24;
+    --body-text: #4D5260;
+    --bg-cool-white: #F8F9FD;
+    --bg-secondary: #EFF4FA;
+    --card-white: #FFFFFF;
+    --cyan-accent: #DDF9FC;
+    --cyan-border: #bcecf4;
+    --nav-height: 90px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Eternalo', 'Cinzel Decorative', 'Times New Roman', serif !important;
+    letter-spacing: 0.03em;
+}
+
+html, body, button, input, select, textarea, a, p, span, h1, h2, h3, h4, h5, h6 {
+    font-family: 'Eternalo', 'Cinzel Decorative', 'Times New Roman', serif !important;
+    letter-spacing: 0.03em;
+}
+
+body {
+    background-color: var(--bg-cool-white);
+    color: var(--body-text);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--main-heading);
+    font-family: 'Eternalo', 'Cinzel Decorative', 'Times New Roman', serif !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Custom Heading Utility Classes */
+.your-heading-class {
+  font-family: 'Eternalo', 'Cinzel Decorative', 'Times New Roman', serif !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.cinzel-heading {
+  font-family: 'Cinzel Decorative', serif !important;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
