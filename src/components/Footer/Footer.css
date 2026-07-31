@@ -1,71 +1,382 @@
-/* =====================================
-   FOOTER SECTION
-===================================== */
+/* ==========================================================================
+   CLEAN FOOTER WITH PERFECT FULL "PRINCE AC" BACKGROUND WATERMARK (NO BOXES)
+   ========================================================================== */
 
-.footer {
-    background: #111;
-    color: #fff;
-    padding: 60px 5% 40px;
-    position: relative;
-    overflow: hidden;
+.ebury-style-footer {
+  background-color: #121215;
+  color: #D1D5DB;
+  min-height: 100vh;
+  padding: 5rem 5% 3rem 5%;
+  position: relative;
+  overflow: hidden;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
-.footer-inner {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: flex;
+/* PERFECT FULL VISIBILITY "PRINCE AC" BACKGROUND WATERMARK */
+.footer-bg-watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: clamp(3.5rem, 15vw, 19rem);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.085);
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+  text-transform: uppercase;
+  text-align: center;
+  max-width: 98vw;
+  width: 100%;
+  line-height: 1;
+}
+
+.footer-content-container {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* MERRIWEATHER FONT UTILITY */
+.merriweather-font {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+/* TOP MAIN HEADLINE & BRAND HEADER */
+.footer-headline-block {
+  margin-bottom: 4rem;
+}
+
+.footer-brand-top-tag {
+  color: #38BDF8;
+  font-family: "Merriweather", serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+}
+
+.footer-brand-h2 {
+  color: #FFFFFF;
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-size: clamp(2.8rem, 5.5vw, 4.8rem);
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  word-spacing: 0.08em;
+  margin: 0 0 0.4rem 0;
+  line-height: 1.1;
+  text-shadow: 0 0 40px rgba(56, 189, 248, 0.2);
+}
+
+.footer-owner-h2 {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-size: clamp(1.8rem, 3.2vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  margin: 0 0 1.25rem 0;
+  line-height: 1.2;
+  background: linear-gradient(135deg, #38BDF8 0%, #818CF8 60%, #FFFFFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.footer-brand-sub {
+  color: #94A3B8;
+  font-family: "Merriweather", serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  max-width: 780px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* MULTI-COLUMN LINKS GRID */
+.footer-columns-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2.8rem;
+  margin-bottom: 4rem;
+}
+
+.footer-col-group {
+  grid-column: span 12;
+  display: flex;
+  flex-direction: column;
+  gap: 2.8rem;
+}
+
+@media (min-width: 640px) {
+  .footer-col-group {
+    grid-column: span 6;
+  }
+}
+
+@media (min-width: 1024px) {
+  .footer-col-group {
+    grid-column: span 3;
+  }
+}
+
+.footer-col-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-col-heading {
+  color: #FFFFFF;
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-variation-settings: "wdth" 100;
+  font-size: 1.45rem;
+  font-weight: 800;
+  margin: 0 0 1.4rem 0;
+  letter-spacing: 0.06em;
+  word-spacing: 0.1em;
+  text-transform: uppercase;
+  position: relative;
+  display: inline-block;
+}
+
+.footer-col-heading::after {
+  content: '';
+  display: block;
+  width: 42px;
+  height: 3px;
+  background: linear-gradient(90deg, #38BDF8, transparent);
+  margin-top: 0.45rem;
+  border-radius: 2px;
+}
+
+.footer-menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.footer-menu-list a {
+  color: #E2E8F0;
+  text-decoration: none;
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-size: 1.12rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  word-spacing: 0.05em;
+  transition: color 0.2s ease, transform 0.2s ease;
+  line-height: 1.6;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.footer-menu-list a:hover {
+  color: #38BDF8;
+  transform: translateX(5px);
+}
+
+.contact-link {
+  color: #CBD5E1 !important;
+  letter-spacing: 0.035em;
+  word-spacing: 0.06em;
+  font-weight: 500 !important;
+}
+
+.contact-link:hover {
+  color: #FFFFFF !important;
+}
+
+.owner-phone-name {
+  color: #38BDF8;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+/* QUICK ACTIONS */
+.footer-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-footer-app {
+  background: transparent;
+  color: #FFFFFF;
+  border: none;
+  padding: 0;
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  word-spacing: 0.08em;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: opacity 0.25s ease;
+}
+
+.btn-footer-app:hover {
+  opacity: 0.8;
+}
+
+.btn-footer-top-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: transparent;
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+.btn-footer-top-circle:hover {
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* DIVIDER LINE */
+.footer-divider-line {
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.1);
+  margin-bottom: 2.5rem;
+}
+
+/* BOTTOM LEGAL & CERTIFICATION ROW (NO BOXES) */
+.footer-bottom-legal-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.legal-left-block {
+  max-width: 750px;
+}
+
+.legal-links-inline {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.85rem;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  word-spacing: 0.06em;
+}
+
+.copy-label {
+  color: #FFFFFF;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.legal-links-inline a {
+  color: #9CA3AF;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  word-spacing: 0.06em;
+  transition: color 0.2s ease;
+}
+
+.legal-links-inline a:hover {
+  color: #FFFFFF;
+}
+
+.legal-disclaimer-text {
+  color: #94A3B8;
+  font-size: 0.82rem;
+  letter-spacing: 0.035em;
+  word-spacing: 0.06em;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* RIGHT BADGES & CERTIFICATIONS (NO BOX BACKGROUNDS) */
+.legal-right-badges {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.badge-lang-selector {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #9CA3AF;
+  font-size: 0.85rem;
+  font-weight: 500;
+  background: transparent;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.badge-lang-selector:hover {
+  color: #FFFFFF;
+}
+
+.cert-box-badge {
+  background: transparent;
+  border: none;
+  padding: 0;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cert-badge-title {
+  color: #E5E7EB;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+}
+
+.cert-badge-sub {
+  color: #6B7280;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 768px) {
+  .footer-bottom-legal-row {
     flex-direction: column;
-    gap: 40px;
-}
-
-.footer-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    padding-bottom: 30px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
-}
-
-.footer-brand {
-    font-size: 28px;
-    font-weight: 900;
-    letter-spacing: 4px;
-}
-
-.footer-links {
-    display: flex;
-    gap: 24px;
-}
-
-.footer-links a {
-    color: rgba(255, 255, 255, 0.6);
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 1px;
-    transition: color 0.3s;
-}
-
-.footer-links a:hover {
-    color: #fff;
-}
-
-.footer-bottom {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 12px;
-    color: rgba(255, 255, 255, 0.4);
-    letter-spacing: 1.5px;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-@media(max-width: 768px) {
-    .footer-top, .footer-bottom {
-        flex-direction: column;
-        align-items: flex-start;
-    }
+    align-items: flex-start;
+  }
 }

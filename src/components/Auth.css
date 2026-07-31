@@ -1,0 +1,472 @@
+/* =====================================
+   LOGIN, REGISTER & ADMIN AUTH STYLES
+   ===================================== */
+
+.auth-page-root {
+  min-height: 100vh;
+  padding: 130px 20px 80px;
+  background-color: var(--bg-cool-white, #F8F9FD);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+}
+
+.auth-card-container {
+  width: 100%;
+  max-width: 480px;
+  background: var(--card-white, #FFFFFF);
+  border: 1px solid rgba(7, 87, 213, 0.12);
+  border-radius: 24px;
+  padding: 40px 36px;
+  box-shadow: 0 20px 45px rgba(7, 87, 213, 0.08);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* LOGIN TYPE TOGGLE SWITCH */
+.auth-role-tabs {
+  display: flex;
+  background: #EFF4FA;
+  border-radius: 14px;
+  padding: 4px;
+  margin-bottom: 24px;
+}
+
+.role-tab-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: #64748B;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.25s ease;
+}
+
+.role-tab-btn.active {
+  background: #FFFFFF;
+  color: #0757D5;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.auth-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background: #DDF9FC;
+  color: #0757D5;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.auth-header h2 {
+  font-size: 24px;
+  font-weight: 900;
+  color: #171B24;
+  margin-bottom: 6px;
+}
+
+.auth-header p {
+  font-size: 13.5px;
+  color: #64748B;
+  line-height: 1.4;
+}
+
+/* BANNERS */
+.auth-info-banner {
+  background: #EFF6FF;
+  border: 1px solid #93C5FD;
+  color: #1D4ED8;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.auth-error-banner {
+  background: #FEF2F2;
+  border: 1px solid #FCA5A5;
+  color: #DC2626;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.auth-success-box {
+  background: #ECFDF5;
+  border: 1px solid #10B981;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+}
+
+.auth-security-box {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 20px;
+  margin-top: 15px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot-link {
+  color: #0757D5;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.input-group label {
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #171B24;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 14px;
+  color: #94A3B8;
+  pointer-events: none;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 13px 14px 13px 44px;
+  background: #F8FAFC;
+  border: 1.5px solid #E2E8F0;
+  border-radius: 12px;
+  font-size: 14.5px;
+  color: #171B24;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.auth-input:focus {
+  background: #FFFFFF;
+  border-color: #0757D5;
+  box-shadow: 0 0 0 3px rgba(7, 87, 213, 0.12);
+}
+
+.toggle-password-btn {
+  position: absolute;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: #94A3B8;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+}
+
+.toggle-password-btn:hover {
+  color: #0757D5;
+}
+
+.strength-bar-bg {
+  width: 100%;
+  height: 4px;
+  background: #E2E8F0;
+  border-radius: 4px;
+  margin-top: 6px;
+  overflow: hidden;
+}
+
+.strength-bar-fill {
+  height: 100%;
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-auth-submit {
+  width: 100%;
+  padding: 14px;
+  background: #0757D5;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 6px 20px rgba(7, 87, 213, 0.25);
+  transition: all 0.25s ease;
+  margin-top: 6px;
+}
+
+.btn-auth-submit:hover {
+  background: #0545AA;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(7, 87, 213, 0.35);
+}
+
+.auth-footer-action {
+  text-align: center;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid #F1F5F9;
+  font-size: 13.5px;
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn-secondary-link {
+  color: #0757D5;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn-secondary-link:hover {
+  text-decoration: underline;
+}
+
+/* =====================================
+   ADMIN DASHBOARD STYLES
+   ===================================== */
+
+.admin-dashboard-root {
+  min-height: 100vh;
+  padding: 120px 24px 80px;
+  background: #F8FAFC;
+  font-family: inherit;
+}
+
+.admin-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.admin-header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 32px;
+  background: #FFFFFF;
+  padding: 24px 28px;
+  border-radius: 20px;
+  border: 1px solid rgba(7, 87, 213, 0.12);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+.admin-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #DDF9FC;
+  color: #0757D5;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.admin-title-wrap h1 {
+  font-size: 24px;
+  font-weight: 900;
+  color: #171B24;
+  margin-bottom: 4px;
+}
+
+.admin-title-wrap p {
+  color: #64748B;
+  font-size: 14px;
+}
+
+.btn-admin-logout {
+  background: #FEF2F2;
+  color: #DC2626;
+  border: 1px solid #FCA5A5;
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.btn-admin-logout:hover {
+  background: #DC2626;
+  color: #FFFFFF;
+}
+
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.stat-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.02);
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #F1F5F9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-num {
+  font-size: 22px;
+  font-weight: 900;
+  color: #171B24;
+}
+
+.stat-label {
+  font-size: 12.5px;
+  color: #64748B;
+  font-weight: 600;
+}
+
+.admin-table-container {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+.admin-table-container h3 {
+  font-size: 16px;
+  font-weight: 800;
+  color: #171B24;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-table th, .admin-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #F1F5F9;
+  font-size: 13.5px;
+}
+
+.admin-table th {
+  background: #F8FAFC;
+  color: #64748B;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.status-pill {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11.5px;
+  font-weight: 800;
+}
+
+.status-pill.pending {
+  background: #FEF3C7;
+  color: #D97706;
+}
+
+.status-pill.in-progress {
+  background: #DBEAFE;
+  color: #2563EB;
+}
+
+.status-pill.completed {
+  background: #D1FAE5;
+  color: #059669;
+}
+
+.btn-action-complete {
+  background: #10B981;
+  color: #FFFFFF;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.btn-action-complete:hover {
+  opacity: 0.85;
+}

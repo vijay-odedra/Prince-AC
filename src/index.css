@@ -1,7 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=DM+Serif+Display:ital@0;1&family=Fira+Code:wght@300..700&display=swap');
 @import "tailwindcss";
 
-/* 1. Define the font family */
+/* 1. Define local font family fallback */
 @font-face {
   font-family: 'Eternalo';
   src: url('fonts/eternalo.woff2') format('woff2'),
@@ -31,13 +31,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Eternalo', 'Cinzel Decorative', 'Times New Roman', serif !important;
-    letter-spacing: 0.03em;
-}
-
-html, body, button, input, select, textarea, a, p, span, h1, h2, h3, h4, h5, h6 {
-    font-family: 'Eternalo', 'Cinzel Decorative', 'Times New Roman', serif !important;
-    letter-spacing: 0.03em;
+    letter-spacing: 0.02em;
 }
 
 body {
@@ -48,26 +42,64 @@ body {
     -moz-osx-font-smoothing: grayscale;
 }
 
-h1, h2, h3, h4, h5, h6 {
-    color: var(--main-heading);
-    font-family: 'Eternalo', 'Cinzel Decorative', 'Times New Roman', serif !important;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
+/* HIDE SCROLLBAR GLOBALLY FOR ALL BROWSERS */
+html, body, * {
+    -ms-overflow-style: none !important; /* IE and Edge */
+    scrollbar-width: none !important; /* Firefox */
 }
 
-/* Custom Heading Utility Classes */
-.your-heading-class {
-  font-family: 'Eternalo', 'Cinzel Decorative', 'Times New Roman', serif !important;
+::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+/* HEADINGS (DM Serif Display) */
+h1, h2, h3, h4, h5, h6, .heading-font {
+    color: var(--main-heading);
+    font-family: "DM Serif Display", 'Eternalo', serif !important;
+    font-weight: 400;
+    letter-spacing: 0.03em;
+}
+
+/* SUB TEXT, PARAGRAPHS & FORM CONTENT (Fira Code) */
+p, span, sub, small, label, input, textarea, select, button, a, li, td, th, .fira-code, .sub-text {
+    font-family: "Fira Code", monospace !important;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+/* FIRA CODE UTILITY CLASSES */
+.fira-code-regular {
+  font-family: "Fira Code", monospace !important;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.fira-code-bold {
+  font-family: "Fira Code", monospace !important;
+  font-optical-sizing: auto;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  font-style: normal;
+}
+
+/* DM Serif Display Classes */
+.dm-serif-display-regular {
+  font-family: "DM Serif Display", serif !important;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.dm-serif-display-regular-italic {
+  font-family: "DM Serif Display", serif !important;
+  font-weight: 400;
+  font-style: italic;
 }
 
 .cinzel-heading {
   font-family: 'Cinzel Decorative', serif !important;
   font-weight: 700;
-  text-transform: uppercase;
 }
 
 #root {
@@ -76,4 +108,3 @@ h1, h2, h3, h4, h5, h6 {
     display: flex;
     flex-direction: column;
 }
-

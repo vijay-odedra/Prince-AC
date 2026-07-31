@@ -1,0 +1,313 @@
+/* ==========================================================================
+   TECHNICIANS MODULE STYLES (MODULE 3)
+   ========================================================================== */
+
+.technicians-module-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.module-header-bar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.module-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: #EFF6FF;
+  color: #2563EB;
+  border: 1px solid #BFDBFE;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.4rem;
+}
+
+.module-title {
+  font-family: "Merriweather", serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #0F172A;
+  margin: 0 0 0.3rem 0;
+  line-height: 1.2;
+}
+
+.module-subtitle {
+  color: #64748B;
+  font-size: 0.92rem;
+  margin: 0;
+}
+
+.module-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.btn-primary-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background-color: #2563EB;
+  color: #FFFFFF;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.75rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+  transition: all 0.2s ease;
+}
+
+.btn-primary-action:hover {
+  background-color: #1D4ED8;
+  transform: translateY(-1px);
+}
+
+.btn-icon-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 0.75rem;
+  color: #475569;
+  cursor: pointer;
+}
+
+.btn-icon-secondary:hover {
+  background-color: #F8FAFC;
+  color: #2563EB;
+}
+
+/* FILTER & SEARCH */
+.module-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  padding: 0.85rem 1.25rem;
+  border-radius: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.status-filter-pills {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.filter-pill {
+  padding: 0.45rem 0.85rem;
+  border-radius: 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  color: #64748B;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-pill.active {
+  background-color: #EFF6FF;
+  color: #2563EB;
+  border-color: #BFDBFE;
+  font-weight: 700;
+}
+
+/* TECH CARDS GRID */
+.tech-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.tech-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  box-shadow: 0 4px 16px -2px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  transition: all 0.2s ease;
+}
+
+.tech-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.08);
+  border-color: #CBD5E1;
+}
+
+.tech-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.tech-avatar-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #DBEAFE 0%, #BFDBFE 100%);
+  color: #1E40AF;
+  font-weight: 800;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.15);
+}
+
+.tech-header-info {
+  flex: 1;
+}
+
+.tech-name {
+  font-family: "Merriweather", serif;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 0.2rem 0;
+}
+
+.tech-spec-label {
+  font-size: 0.76rem;
+  color: #64748B;
+  font-weight: 600;
+  display: block;
+}
+
+/* STATUS PILLS */
+.status-pill-green, .status-pill-amber, .status-pill-gray {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  padding: 0.25rem 0.6rem;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+.status-pill-green { background-color: #DCFCE7; color: #166534; }
+.status-pill-amber { background-color: #FEF3C7; color: #92400E; }
+.status-pill-gray { background-color: #F1F5F9; color: #475569; }
+
+.status-dot-green { width: 6px; height: 6px; border-radius: 50%; background-color: #16A34A; }
+.status-dot-amber { width: 6px; height: 6px; border-radius: 50%; background-color: #D97706; }
+.status-dot-gray { width: 6px; height: 6px; border-radius: 50%; background-color: #64748B; }
+
+.tech-details-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  color: #475569;
+  background-color: #F8FAFC;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.detail-icon {
+  color: #94A3B8;
+}
+
+.detail-link {
+  color: #2563EB;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.tech-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-top: 1px solid #F1F5F9;
+  padding-top: 0.75rem;
+}
+
+.status-change-group {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.quick-label {
+  font-size: 0.62rem;
+  font-weight: 800;
+  color: #94A3B8;
+  margin-right: 0.2rem;
+}
+
+.btn-status-toggle {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.2rem 0.45rem;
+  border-radius: 0.4rem;
+  border: 1px solid #E2E8F0;
+  background-color: #FFFFFF;
+  color: #64748B;
+  cursor: pointer;
+}
+
+.btn-status-toggle.active-green { background-color: #DCFCE7; color: #166534; border-color: #86EFAC; }
+.btn-status-toggle.active-amber { background-color: #FEF3C7; color: #92400E; border-color: #FDE68A; }
+.btn-status-toggle.active-gray { background-color: #E2E8F0; color: #334155; border-color: #CBD5E1; }
+
+.btn-assign-visit {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.6rem;
+  background-color: #2563EB;
+  color: #FFFFFF;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.2);
+}
+
+.btn-assign-visit:hover {
+  background-color: #1D4ED8;
+}
+
+@media (max-width: 1200px) {
+  .tech-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .tech-cards-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

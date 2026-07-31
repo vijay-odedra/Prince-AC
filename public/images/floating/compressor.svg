@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+    <defs>
+      <linearGradient id="grad_compressor" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#1685F8" stop-opacity="0.9" />
+        <stop offset="100%" stop-color="#05054B" stop-opacity="0.95" />
+      </linearGradient>
+      <filter id="shadow_compressor" x="-10%" y="-10%" width="120%" height="120%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#05054B" flood-opacity="0.25" />
+      </filter>
+    </defs>
+    <rect width="120" height="120" rx="24" fill="url(#grad_compressor)" filter="url(#shadow_compressor)" />
+    <rect x="12" y="12" width="96" height="96" rx="18" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity="0.3" stroke-dasharray="8 6" />
+    <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="28" letter-spacing="3">COMPRESSOR</text>
+    <text x="50%" y="65%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="600" font-size="14" opacity="0.8">HVAC PRECISION COMPONENT</text>
+  </svg>
